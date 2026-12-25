@@ -162,7 +162,7 @@ p { margin: 0 0 1em; }
 .shelf {
   position: relative;
   background-color: #6d5440;
-  background-image: url("../img/hero-porch.jpg");
+  background-image: url("../img/hero-porch.jpg?v=4a7a344b"); background-image: image-set(url('../img/w/hero-porch-756.webp?v=6c26ff9e') type('image/webp'), url('../img/hero-porch.jpg?v=4a7a344b') type('image/jpeg'));
   background-size: cover; background-position: center 70%;
   min-height: 340px;
   display: flex; align-items: flex-end; justify-content: center;
@@ -410,7 +410,7 @@ ul.dashes li::before { content: ""; position: absolute; left: 0; top: 1.05em; wi
 .brand img.face { width:56px; height:56px; border-radius:50%; flex:none; display:block; }
 
 /* Hazel-style photo header (23 Dec 2026) */
-.photo-hero { position:relative; background:#f3e9dc url('../img/hero-host.jpg') right center / auto 100% no-repeat; }
+.photo-hero { position:relative; background:#f3e9dc url('../img/hero-host.jpg?v=4fe64d4a') right center / auto 100% no-repeat; background-image: image-set(url('../img/w/hero-host-1672.webp?v=df1dc5fa') type('image/webp'), url('../img/hero-host.jpg?v=4fe64d4a') type('image/jpeg')); }
 .photo-hero::before { content:""; position:absolute; inset:0; background:linear-gradient(90deg, #f3e9dc 0%, #f3e9dc 36%, rgba(243,233,220,.8) 46%, rgba(243,233,220,0) 56%); pointer-events:none; }
 .photo-hero > .wrap { position:relative; min-height:560px; align-items:center; }
 .photo-hero .hero-side { visibility:hidden; }
@@ -448,3 +448,6 @@ ul.dashes li::before { content: ""; position: absolute; left: 0; top: 1.05em; wi
   .hero { padding-top: 1.2rem !important; }
   main img:not(.face):not(.hero-photo-m):not(.cover) { max-height: 320px; object-fit: cover; }
 }
+
+/* light pictures, added when publishing */
+picture { display: contents; }
