@@ -451,3 +451,4 @@ ul.dashes li::before { content: ""; position: absolute; left: 0; top: 1.05em; wi
 
 /* light pictures, added when publishing */
 picture { display: contents; }
+picture > source { display: none; }
